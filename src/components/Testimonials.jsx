@@ -77,7 +77,8 @@ function Testimonial({ author, children, locale = 'en' }) {
 }
 
 export function Testimonials({ translations, locale = 'en' }) {
-  const all = translations.allTestimonials
+  // Newest testimonials are appended to the end of the list; show them first
+  const all = [...translations.allTestimonials].reverse()
   // Distribute flat array into three columns
   const columns = [[], [], []]
   all.forEach((item, index) => {
