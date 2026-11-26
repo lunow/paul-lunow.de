@@ -1,0 +1,23 @@
+src/locales/de/common.json
+  s_9c260fbe4bb692::t_29686a0227e467 168-169
+src/locales/en/common.json
+  s_9c260fbe4bb692::t_2c6529b957c6bf 168-169
+src/components/Testimonials.jsx
+  s_9c260fbe4bb692::t_ca8b2f7c4e3541 80-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8452f786c6db778ef3eb328e1ca2755671e1b4d5",
+  "prompts": {},
+  "sessions": {
+    "s_9c260fbe4bb692": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4c1aa1a4-c056-47c5-9924-cc3c8178775f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Paul Lunow <paul.lunow@ventionteams.com>"
+    }
+  }
+}
